@@ -1,0 +1,16 @@
+.projects-section { margin-top:12px; padding:17px 17px 20px; }
+.projects-top .section-heading {margin-top: 4px; font-size: 27px; margin-bottom: 17px; color: #071d4d;}
+.projects-top { display:flex; justify-content:space-between; align-items:center; padding:0 5px 7px; }
+.projects-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:13px; }
+.project-card { border:1px solid #dceaff; border-radius:13px; overflow:hidden; background:#fff; box-shadow:0 3px 9px #1c66b51a; }
+.project-info { padding:20px 15px 10px; }
+.project-info h3 { font-size:15px; line-height:1.35; min-height:30px; margin:0 0 7px; }
+.project-info h3 i {font-size: 15px; margin-right: 6px;}
+.project-overview {margin-top:16px; margin-bottom:12px;}
+.project-overview p {font-size:14px; line-height:1.65; color:#555; margin:5 0 12px; text-align:justify;}
+.project-overview p:last-child { margin-bottom:6;}
+.project-bottom {display:flex; justify-content:flex-end; align-items:center; margin-top:-20px; margin-bottom: 9px; gap: 18px; font-size:13px; }
+.project-bottom .pill-button {padding:7px 14px; white-space:nowrap; font-size:12px; border-radius:10px; background: #ffffff;}
+
+@media(max-width:900px) {.projects-grid { grid-template-columns:repeat(2,1fr); }}
+@media(max-width:520px) {.projects-grid { grid-template-columns:1fr; } .projects-top { align-items:flex-start; gap:8px; } .project-card img { height:120px; }}

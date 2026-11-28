@@ -1,0 +1,15 @@
+:root {--navy: #061e52; --blue: #0879ed; --blue-dark: #0750bd; --pale: #eaf3ff; --line: #d9e9ff; --muted: #52617d; --shadow: 0 4px 16px rgba(29, 105, 200, .10);}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 82px; }
+body { margin: 0; color: var(--navy); background: #f8fbff; font-family: "Poppins", Arial, sans-serif; font-size: 14px; }
+a { color: inherit; text-decoration: none; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button { font: inherit; }
+main { max-width: 1536px; margin: auto; padding: 0 3.05% 12px; }
+.section-card { background: linear-gradient(120deg, #fff 0%, #f7fbff 100%); border: 1px solid var(--line); border-radius: 21px; box-shadow: var(--shadow); overflow: hidden; }
+.section-heading { display: flex; align-items: center; gap: 13px; margin: 0; font-size: 25px; line-height: 1.2; font-weight: 700; letter-spacing: -.7px; }
+.section-heading .heading-icon { color: var(--navy); font-size: 28px; }
+.pill-button { display: inline-flex; align-items: center; justify-content: center; gap: 9px; padding: 10px 19px; border: 1.5px solid #b9d6ff; border-radius: 30px; color: #0647ad; background: #f7fbff; font-weight: 600; box-shadow: 0 2px 7px #cfe2ff66; transition: .2s; }
+.pill-button:hover { transform: translateY(-2px); background: #e9f3ff; }
+
+@media (max-width: 900px) { main { padding-left: 18px; padding-right: 18px; } }

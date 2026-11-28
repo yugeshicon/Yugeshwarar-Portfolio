@@ -1,0 +1,336 @@
+.internship-education-row {display: grid; grid-template-columns: 1.9fr 1fr; gap: 20px; align-items: stretch; width: 100%; margin-top: 13px;}
+#internships, #education {min-width: 0; width: 100%;}
+.internship-card, .education-card {box-sizing: border-box; width: 100%; height: 100%; min-width: 0; margin-top: 0; padding: 17px 19px 19px; background: linear-gradient(110deg, #ffffff, #f4f8ff); border: 1px solid #dceaff; border-radius: 22px;}
+.internship-card .section-heading, .education-card .section-heading { margin-top: 5px; margin-bottom: 22px; color: #071d4d;}
+.internship-card {padding: 17px 19px 19px; margin-top: 0; background: linear-gradient(110deg, #ffffff, #f4f8ff);}
+.internship-card .section-heading {
+    margin-top: 3px;
+    margin-bottom: 22px;
+    color: #071d4d;
+}
+
+/* INTERNSHIP LIST - TWO COLUMNS */
+
+.internship-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+}
+
+/* INDIVIDUAL INTERNSHIP CARD */
+
+/* INTERNSHIP CARD */
+
+.internship-item {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 18px;
+
+    background: #ffffff;
+    border: 1px solid #dceaff;
+    border-radius: 16px;
+
+    box-shadow: 0 3px 10px rgba(28, 102, 181, 0.07);
+    transition: all 0.3s ease;
+}
+
+/* INTERNSHIP HEADER */
+
+.internship-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+/* INTERNSHIP TITLE */
+
+.internship-header h4 {
+    flex: 1;
+    margin: 0;
+
+    color: #071d4d;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+/* DURATION */
+
+.internship-header .duration {
+    margin-top: 2px;
+    flex-shrink: 0;
+    white-space: nowrap;
+    color: #0755bf;
+    font-size: 12.5px;
+    font-weight: 580;
+}
+
+/* DESCRIPTION */
+
+.internship-item .description {
+    margin: 26px 0 15px;
+    color: #555;
+    font-size: 14px;
+    line-height: 1.65;
+    text-align: justify;
+}
+
+/* TOOLS */
+
+.internship-tools {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+
+    margin-top: 2px;
+    margin-bottom: 12px;
+
+    color: #555;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* GITHUB BUTTON */
+
+.company-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    align-self: flex-end;
+
+    margin-top: -18px;
+    padding: 8px 15px;
+
+    color: #0755bf;
+    background: #ffffff;
+    border: 1px solid #b8d5ff;
+    border-radius: 10px;
+
+    font-size: 12px;
+    font-weight: 550;
+    text-decoration: none;
+
+    box-shadow: 0 3px 8px rgba(28, 102, 181, 0.08);
+    transition: all 0.3s ease;
+    white-space:nowrap; 
+}
+
+.company-link:hover {
+    background: #ffffff;
+    transform: translateY(-2px);
+}
+
+
+
+/* ==========================================
+   EDUCATION SECTION
+========================================== */
+
+/* EDUCATION CARD */
+
+#education.education-card {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 15px 17px 17px;
+    margin-top: 0;
+    background: linear-gradient(110deg, #ffffff, #f4f8ff);
+}
+
+/* EDUCATION LIST */
+
+.education-card .section-heading {
+    margin-top: 4px;
+    margin-bottom: 22px;
+    color: #071d4d;
+}
+/* INTERNSHIP HEADER */
+
+.education-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+/* INTERNSHIP TITLE */
+
+.education-header h4 {
+    flex: 1;
+    margin: 0;
+
+    color: #071d4d;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.education-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+/* EDUCATION ITEM */
+
+.education-item {
+    box-sizing: border-box;
+    min-width: 0;
+    padding: 12px;
+
+    background: linear-gradient(145deg, #ffffff, #f9fbff);
+    border: 1px solid #dceaff;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(28, 102, 181, 0.07);
+}
+
+/* EDUCATION HEADER */
+
+.education-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+/* DEGREE */
+
+.education-item h4 {
+    margin: 4px 0 20px;
+    color: #071d4d;
+    font-size: 15px;
+    font-weight: 5500;
+    line-height: 1.5;
+}
+
+/* DURATION */
+
+.education-header .duration {
+    flex-shrink: 0;
+    white-space: nowrap;
+    color: #0755bf;
+    font-size: 13px;
+    font-weight: 580;
+    margin-top: -15px;
+}
+
+/* COLLEGE NAME */
+
+.education-item .institution {
+    margin: 1px 0 8px;
+    color: #555;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* LOCATION */
+
+.education-item .location {
+    margin: 2px 0 6px;
+    color: #555;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* PERCENTAGE */
+
+.education-item .percentage {
+    margin: 2px 0 0;
+    color: #555;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+/* TABLETS */
+
+@media (max-width: 900px) {
+
+    .internship-education-row {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 520px) {
+
+    /* SECTION CARDS */
+
+    .internship-card,
+    .education-card {
+        padding: 18px 13px;
+    }
+
+    /* INTERNSHIP LIST */
+
+    .internship-list {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    /* INDIVIDUAL CARDS */
+
+    .internship-item,
+    .education-item {
+        padding: 14px;
+    }
+
+    /* INTERNSHIP TITLE */
+
+    .internship-header h4 {
+        font-size: 14px;
+    }
+
+    /* INTERNSHIP DESCRIPTION */
+
+    .internship-item .description {
+        font-size: 12px;
+        text-align: left;
+        margin: 16px 0 12px;
+    }
+
+    /* INTERNSHIP TOOLS */
+
+    .internship-tools {
+        gap: 5px;
+        font-size: 12px;
+    }
+
+    .tool-tag {
+        font-size: 11px;
+    }
+
+    /* GITHUB BUTTON */
+
+    .company-link {
+        margin-top: 8px;
+    }
+
+    /* EDUCATION TITLE */
+
+    .education-item h4 {
+        font-size: 14px;
+    }
+
+    /* EDUCATION DURATION */
+
+    .education-header {
+        gap: 6px;
+    }
+
+    .education-header .duration {
+        font-size: 11px;
+        margin-top: 0;
+    }
+
+}

@@ -1,0 +1,16 @@
+.site-header {height: 70px; width: 100%; box-sizing: border-box; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 18px; padding: 0 max(5.5%, calc((100% - 1368px)/2)); background: #eff6ff; border-bottom: 1px solid #d8e7fb; position: fixed; top: 0; left: 0; z-index: 1000;}
+.brand {justify-self: start; display: flex; align-items: center; gap: 13px; min-width: 245px;}
+.brand-mark {font-size: 39px; color: var(--navy); line-height: 1;}
+.brand-name {font-size: 20px; font-weight: 700; line-height: 1.2;}
+.brand-role {font-size: 15px;}
+.nav-links {justify-self: center; display: flex; align-items: center; justify-content: center; gap: 8px;}
+.nav-links a {padding: 9px 13px; border-radius: 24px; font-weight: 600; white-space: nowrap;}
+.nav-links a:hover, .nav-links a.active {color: white; background: #0784ed;}
+.site-header > .outline-button, .site-header > .cv-button {justify-self: end; white-space: nowrap;}
+.cv-button {background: #001d50; color: #fff; padding: 8px 15px; border-radius: 28px; font-weight: 600;}
+.menu-toggle {display: none; border: 0; background: transparent; color: var(--navy); font-size: 26px;}
+body {padding-top: 70px;}
+html {scroll-padding-top: 85px;}
+
+@media(max-width:1050px) {.site-header {padding: 0 22px; gap: 10px;} .brand {min-width: auto;} .nav-links {gap: 0;} .nav-links a {padding: 8px; font-size: 12px;}}
+@media(max-width:760px) {.site-header {height: 66px; grid-template-columns: 1fr auto; padding: 0 22px;} body {padding-top: 66px;} .menu-toggle {display: block; justify-self: end;} .site-header > .outline-button, .site-header > .cv-button {display: none;} .nav-links {display: none; position: absolute; top: 65px; left: 0; right: 0; padding: 14px; background: #f2f7ff; border-bottom: 1px solid var(--line); flex-direction: column; align-items: stretch;} .nav-links.open {display: flex;} .nav-links a {text-align: center;} .brand-mark {font-size: 32px;} .brand-name {font-size: 17px;}}

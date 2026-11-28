@@ -1,0 +1,4 @@
+.site-footer {margin-top: 2px; min-height:54px; background:#001b4d; color:#fff; display:flex; align-items:center; justify-content:space-between; gap:15px; padding:12px 3.2%; font-size:11px; }
+.site-footer .footer-center { font-weight:600; letter-spacing:.2px; }
+
+@media(max-width:700px) { .site-footer { flex-direction:column; text-align:center; gap:5px; } }

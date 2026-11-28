@@ -1,0 +1,18 @@
+.bottom-grid {display: grid; grid-template-columns: 1fr; gap: 13px; margin-top: 12px;}
+.info-card {min-height: 100px; padding: 14px 17px; position: relative; background: linear-gradient(110deg, #fff, #f1f7ff);}
+.info-card h2 {font-size: 22px; margin: 2px 0 5px; display: flex; align-items: center; gap: 12px;}
+.info-card h2 span {font-size: 22px;}
+.contact-card {display: flex; flex-direction: column; overflow: hidden;}
+.contact-bottom-row {display: flex; align-items: center; gap: 25px; width: 100%;}
+.contact-card p {font-size: 14px; line-height: 1.6; max-width: none; margin: 0; color: #555;}
+.contact-divider {width: 1px; height: 30px; background: #b8cce8; flex-shrink: 0;}
+.contact-card .socials {display: flex; align-items: center; gap: 13px; margin: 0; flex-shrink: 0;}
+.contact-card .socials a {display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 9px; background: #ffffff; color: #0879ed; border: 1px solid #b9d5ff; font-size: 18px; font-weight: 700; text-decoration: none; transition: all 0.25s ease;}
+.contact-card .socials a:hover {background: #eef6ff; color: #0059bd; border-color: #0879ed; transform: translateY(-3px);}
+.contact-cta {position: relative; align-self: flex-end; display: inline-flex; align-items: center; justify-content: center; margin-top: -35px; background: #ffffff; color: #0879ed; border: 1px solid #b9d5ff; padding: 10px 15px; border-radius: 13px; font-size: 13px; font-weight: 600; text-decoration: none; box-shadow: 0 3px 10px rgba(8, 121, 237, 0.08); transition: all 0.25s ease;}
+.contact-cta:hover {background: #eef6ff; color: #0059bd; border-color: #0879ed; transform: translateY(-2px); box-shadow: 0 5px 14px rgba(8, 121, 237, 0.12);}
+.contact-card img {position: absolute; width: 43%; right: 2px; top: 0; opacity: .9;}
+
+@media (max-width: 900px) {.bottom-grid {grid-template-columns: 1fr 1fr;} .contact-card {grid-column: span 2;}}
+@media (max-width: 650px) {.contact-bottom-row {flex-wrap: wrap; gap: 12px;} .contact-card p {width: 100%;} .contact-divider {display: none;}}
+@media (max-width: 520px) {.bottom-grid {grid-template-columns: 1fr;} .contact-card {grid-column: auto;} .info-card {min-height: 145px;}} 
