@@ -5,8 +5,8 @@ const certificates = [
   {name: "Tableau", issuer: "Simplilearn", date: "Aug 2026", link: "assets/certificates/Tableau Certificate.pdf"},
   {name: "Excel", issuer: "Decodet", date: "Nov 2025", link: "assets/certificates/Excel Certificate.pdf"},
   {name: "Statistics", issuer: "Simplilearn", date: "Jun 2026", link: "assets/certificates/Statistics Certificate.pdf"},
-  {name: "ML", issuer: "N/A", date: "N/A", link: "#"},
-  {name: "AI", issuer: "N/A", date: "N/A", link: "#"}
+  {name: "ML", issuer: "Simplilearn", date: "Nov 2026", link: "#"},
+  {name: "AI", issuer: "Simplilearn", date: "Dec 2026", link: "#"}
 ];
 
 export const certifications = () => `
