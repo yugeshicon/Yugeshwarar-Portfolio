@@ -6,7 +6,7 @@ The portfolio is designed to present my work in a clear, professional, and respo
 
 ## Live Portfolio
 
-- **Website:** [yugeshwarar.vercel.app] (https://yugeshwarar.vercel.app/)
+- **Website:** [yugeshwarar.vercel.app](https://yugeshwarar.vercel.app/)
 - **GitHub:** [github.com/yugeshicon](https://github.com/yugeshicon)
 - **LinkedIn:** [linkedin.com/in/yugeshwarar](https://www.linkedin.com/in/yugeshwarar/)
 
@@ -72,17 +72,15 @@ Analysed healthcare insurance data to understand customer demographics, insuranc
 
 ## Internship Experience
 
-### Power BI Intern | Cognifyz IT Solutions
-**Duration:** July 2026  
-**Tools:** Power BI, Excel
+### Power BI Intern - Cognifyz IT Solutions
+**Duration:** July 2026   |  **Tools:** Power BI, Excel
 
 Analysed investment data to identify key trends and patterns. Performed data cleaning, transformation, and visualisation, and developed interactive dashboards to present insights and support data-driven decision-making.
 
 [View Internship Work on GitHub](https://github.com/yugeshicon/Cognifyz-Internship-Power-BI)
 
-### Data Analytics Intern | Thiranex
-**Duration:** May 2026  
-**Tools:** Python, Excel
+### Data Analytics Intern - Thiranex
+**Duration:** May 2026   |  **Tools:** Python, Excel
 
 Worked on analytics tasks involving sales analysis, customer segmentation, and predictive modelling. Analysed data, automated reports, and identified insights to support business decisions.
 
@@ -92,8 +90,8 @@ Worked on analytics tasks involving sales analysis, customer segmentation, and p
 
 | Qualification | Institution | Duration | Percentage |
 |---|---|---|---:|
-| M.Sc. Data Science | KPR College of Arts Science and Research, Coimbatore | June 2025 – May 2027 | 89% |
-| B.Sc. Mathematics | Dr. N.G.P Arts and Science College, Coimbatore | June 2022 – May 2025 | 90% |
+| M.Sc. Data Science | KPR College of Arts Science and Research | Jun 2025 – May 2027 | 89% |
+| B.Sc. Mathematics | Dr. N.G.P Arts and Science College | Jun 2022 – May 2025 | 90% |
 
 ## Publication
 
@@ -102,12 +100,11 @@ Worked on analytics tasks involving sales analysis, customer segmentation, and p
 **Author:** Yugeshwarar B  
 **Publisher:** KPR College of Arts Science and Research  
 **ISBN:** 978-81-17685-30-3  
-**Date shown in portfolio:** January 2027
+**Scheduled Date:** January 2027
 
 The book introduces practical topics in data analytics and business intelligence, including Excel, SQL, Python, Power BI, Tableau, statistical analysis, data cleaning, and visualisation.
 
-- [Verify ISBN](https://isbn.gov.in/Home/IsbnSearch)
-- [Open Book Preview](assets/Book%20Preview.pdf)
+[Verify ISBN](https://isbn.gov.in/Home/IsbnSearch)  |  [Open Book Preview](assets/Book%20Preview.pdf)
 
 ## Certifications
 
