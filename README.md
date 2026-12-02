@@ -1,4 +1,4 @@
-# Yugeshwarar B — Data Analyst Portfolio
+# Yugeshwarar B | Portfolio
 
 A personal portfolio website showcasing my background, technical skills, data analytics projects, internship experience, education, publication, certifications, and contact information.
 
@@ -6,7 +6,7 @@ The portfolio is designed to present my work in a clear, professional, and respo
 
 ## Live Portfolio
 
-- **Website:** Add your deployed Vercel URL here
+- **Website:** [yugeshwarar.vercel.app] (https://yugeshwarar.vercel.app/)
 - **GitHub:** [github.com/yugeshicon](https://github.com/yugeshicon)
 - **LinkedIn:** [linkedin.com/in/yugeshwarar](https://www.linkedin.com/in/yugeshwarar/)
 
@@ -39,7 +39,7 @@ The Skills section currently displays:
 - Tableau
 - Microsoft Excel
 - Statistics
-- Machine Learning (ML)
+- Machine Learning
 
 ## Featured Projects
 
@@ -72,7 +72,7 @@ Analysed healthcare insurance data to understand customer demographics, insuranc
 
 ## Internship Experience
 
-### Power BI Intern — Cognifyz IT Solutions
+### Power BI Intern | Cognifyz IT Solutions
 **Duration:** July 2026  
 **Tools:** Power BI, Excel
 
@@ -80,7 +80,7 @@ Analysed investment data to identify key trends and patterns. Performed data cle
 
 [View Internship Work on GitHub](https://github.com/yugeshicon/Cognifyz-Internship-Power-BI)
 
-### Data Analytics Intern — Thiranex
+### Data Analytics Intern | Thiranex
 **Duration:** May 2026  
 **Tools:** Python, Excel
 
@@ -121,8 +121,8 @@ The portfolio currently lists these eight entries:
 | Tableau | Simplilearn | August 2026 |
 | Excel | Decodet | November 2025 |
 | Statistics | Simplilearn | June 2026 |
-| ML | Not specified | Not specified |
-| AI | Not specified | Not specified |
+| ML | Simplilearn | Nov 2026 |
+| AI | Simplilearn | Dec 2026 |
 
 PDF files are included for Python, SQL, Power BI, Tableau, Excel, and Statistics under `assets/certificates/`. The ML and AI entries currently have placeholder details and do not have certificate PDF files linked in the website code.
 
@@ -132,7 +132,7 @@ PDF files are included for Python, SQL, Power BI, Tableau, Excel, and Statistics
 - **CSS3:** Layout, styling, responsive design, and section-specific stylesheets.
 - **JavaScript (ES6 modules):** Builds and renders the portfolio sections.
 - **Font Awesome 6.7.2:** Icons used across the website.
-- **Google Fonts — Poppins:** Website typography.
+- **Google Fonts - Poppins:** Website typography.
 
 ## Project Structure
 
@@ -244,7 +244,7 @@ Keep asset paths and filenames consistent with the references in the JavaScript 
 ## Contact
 
 - **Name:** Yugeshwarar B
-- **Email:** yugesh.icon@gmail.com
+- **Email:** yugeshcore@gmail.com
 - **GitHub:** https://github.com/yugeshicon
 - **LinkedIn:** https://www.linkedin.com/in/yugeshwarar/
 
