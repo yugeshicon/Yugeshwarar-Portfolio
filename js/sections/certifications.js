@@ -1,7 +1,7 @@
 const certificates = [
   {name: "Python", issuer: "NPTEL", date: "Sep 2026", link: "assets/certificates/Python Certificate.pdf"},
   {name: "SQL", issuer: "Simplilearn", date: "Oct 2026", link: "assets/certificates/SQL Certificate.pdf"},
-  {name: "Power BI", issuer: "Microsoft", date: "Apr 2026", link: "assets/certificates/Power Bi Certificate.pdf"},
+  {name: "Power BI", issuer: "Microsoft", date: "Apr 2026", link: "assets/certificates/Power BI Certificate.pdf"},
   {name: "Tableau", issuer: "Simplilearn", date: "Aug 2026", link: "assets/certificates/Tableau Certificate.pdf"},
   {name: "Excel", issuer: "Decodet", date: "Nov 2025", link: "assets/certificates/Excel Certificate.pdf"},
   {name: "Statistics", issuer: "Simplilearn", date: "Jun 2026", link: "assets/certificates/Statistics Certificate.pdf"},

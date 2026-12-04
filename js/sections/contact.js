@@ -9,5 +9,5 @@ export const contact = () => `<section class="section-card info-card contact-car
       <a href="https://mail.google.com/mail/?view=cm&fs=1&to=yugeshcore@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Gmail"> <i class="fa-solid fa-envelope"></i> </a>
     </div>
   </div>
-  <a class="contact-cta" href="https://mail.google.com/mail/?view=cm&fs=1&to=yugesh.icon@gmail.com" target="_blank" rel="noopener noreferrer"> Contact Me &nbsp;➜ </a>
+  <a class="contact-cta" href="https://mail.google.com/mail/?view=cm&fs=1&to=yugeshcore@gmail.com" target="_blank" rel="noopener noreferrer"> Contact Me &nbsp;➜ </a>
 </section>`;
